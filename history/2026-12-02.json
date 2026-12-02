@@ -1,23 +1,23 @@
 {
   "meta": {
     "asof": "2026-12-02",
-    "generated_at": "2026-12-02T13:59:55+09:00",
+    "generated_at": "2026-12-02T23:18:03+09:00",
     "today_signals": 0,
-    "universe_count": 2719,
-    "display_count": 1,
+    "universe_count": 2720,
+    "display_count": 0,
     "fresh": true,
     "source": "KRX Data Marketplace; official KOSPI/KOSDAQ index MA120 market gate",
     "market_filter": "KOSPI/KOSDAQ official index close >= 120-trading-day SMA",
-    "history_latest": "2026-11-27",
+    "history_latest": "2026-12-01",
     "history_effective_latest": "2026-12-02",
     "gap_note": "RS=KRX 전종목 수정수익률; 후보 OHLCV/거래량/252일 신고가=KRX 개별종목 시세.",
     "volume_mode": "krx",
-    "volume_status": "KRX_BEFORE_16_00_RELEASE",
-    "volume_note": "16:00 1차 공개 전 조회한 KRX 거래량. 정규장 확정 거래량으로 해석하지 말 것. NXT 미포함.",
-    "volume_capture_started_at": "2026-12-02T14:00:41+09:00",
-    "volume_capture_finished_at": "2026-12-02T14:01:24+09:00",
+    "volume_status": "KRX_POST_18_10_LATEST",
+    "volume_note": "18:10 이후 조회한 KRX 최신/갱신 거래량. 16:00 1차 스냅샷 아님. NXT 미포함.",
+    "volume_capture_started_at": "2026-12-02T23:18:24+09:00",
+    "volume_capture_finished_at": "2026-12-02T23:18:44+09:00",
     "validation": {
-      "prefilter_count": 5,
+      "prefilter_count": 3,
       "verified_failures": 0,
       "verified_failure_codes": []
     }
@@ -25,9 +25,9 @@
   "market": {
     "KOSPI": {
       "ok": false,
-      "value": 5349.4,
-      "ma120": 6594.731333333333,
-      "gapPct": -18.883731123946724,
+      "value": 5348.86,
+      "ma120": 6594.726833333334,
+      "gapPct": -18.89186413356875,
       "series": [
         {
           "date": "2026-06-10",
@@ -626,8 +626,8 @@
         },
         {
           "date": "2026-12-02",
-          "value": 5349.4,
-          "ma120": 6594.731333333333
+          "value": 5348.86,
+          "ma120": 6594.726833333334
         }
       ],
       "source": "KRX pykrx",
@@ -637,9 +637,9 @@
     },
     "KOSDAQ": {
       "ok": false,
-      "value": 736.56,
-      "ma120": 804.3724166666667,
-      "gapPct": -8.43047514578914,
+      "value": 732.2,
+      "ma120": 804.3360833333334,
+      "gapPct": -8.968400750391137,
       "series": [
         {
           "date": "2026-06-10",
@@ -1238,8 +1238,8 @@
         },
         {
           "date": "2026-12-02",
-          "value": 736.56,
-          "ma120": 804.3724166666667
+          "value": 732.2,
+          "ma120": 804.3360833333334
         }
       ],
       "source": "KRX pykrx",
@@ -1248,38 +1248,5 @@
       "maDays": 120
     }
   },
-  "rows": [
-    {
-      "date": "2026-12-02",
-      "code": "180640",
-      "name": "한진칼",
-      "market": "KOSPI",
-      "close": 276000.0,
-      "entryPrice": null,
-      "cap": 18426387900000.0,
-      "ret120": 141.25874125874125,
-      "rs": 99.67845659163987,
-      "vol": 0.3286751342160877,
-      "clv": 0.34782608695652173,
-      "marketOK": false,
-      "capOK": true,
-      "rsOK": true,
-      "breakout": true,
-      "volOK": false,
-      "clvOK": false,
-      "signal": false,
-      "passCount": 3,
-      "failed": [
-        "시장필터",
-        "거래량",
-        "종가위치"
-      ],
-      "_krxVolume": 230746.0,
-      "_krxPrev20AvgVolume": 702048.85,
-      "_nxtMainVolume": null,
-      "_nxtPrev20AvgVolume": null,
-      "_combinedVolume": null,
-      "_combinedPrev20AvgVolume": null
-    }
-  ]
+  "rows": []
 }
