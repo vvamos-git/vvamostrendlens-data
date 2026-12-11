@@ -1,56 +1,37 @@
 {
   "meta": {
-    "asof": "2026-12-09",
-    "generated_at": "2026-12-09T18:48:02+09:00",
+    "asof": "2026-12-11",
+    "generated_at": "2026-12-11T18:59:16+09:00",
     "today_signals": 0,
-    "universe_count": 2719,
-    "display_count": 2,
+    "universe_count": 2718,
+    "display_count": 3,
     "fresh": true,
     "source": "KRX Data Marketplace; KOSPI/KOSDAQ official index close > 120-trading-day SMA",
     "market_filter": "KOSPI/KOSDAQ official index close > 120-trading-day SMA",
     "market_filter_mode": "index",
-    "history_latest": "2026-12-08",
-    "history_effective_latest": "2026-12-09",
+    "history_latest": "2026-12-10",
+    "history_effective_latest": "2026-12-11",
     "gap_note": "Marcap 외부 이력 미사용; KRX 거래일 달력 및 전종목 수정수익률; 시총/RS 후보 전수 개별 수정주가 검증.",
     "volume_mode": "krx",
     "volume_status": "KRX_POST_18_10_LATEST",
     "volume_note": "18:10 이후 조회한 KRX 최신/갱신 거래량. 16:00 1차 스냅샷 아님. NXT 미포함.",
-    "volume_capture_started_at": "2026-12-09T18:48:50+09:00",
-    "volume_capture_finished_at": "2026-12-09T19:01:23+09:00",
+    "volume_capture_started_at": "2026-12-11T18:59:46+09:00",
+    "volume_capture_finished_at": "2026-12-11T19:08:04+09:00",
     "validation": {
-      "prefilter_count": 78,
+      "prefilter_count": 71,
       "verified_failures": 0,
       "verified_failure_codes": [],
       "failure_details": [],
-      "skipped": [
-        {
-          "code": "491000",
-          "name": "리브스메드",
-          "reason": "NEW_LISTING_INSUFFICIENT_HISTORY",
-          "listing_date": "2025-12-24",
-          "observations": 234,
-          "source": "KRX KIND"
-        }
-      ]
+      "skipped": []
     }
   },
   "market": {
     "KOSPI": {
       "ok": false,
-      "value": 5260.88,
-      "ma120": 6475.410833333333,
-      "gapPct": -18.756042892001833,
+      "value": 5064.32,
+      "ma120": 6412.80525,
+      "gapPct": -21.028008764183205,
       "series": [
-        {
-          "date": "2026-06-17",
-          "value": 8864.24,
-          "ma120": 6004.040999999999
-        },
-        {
-          "date": "2026-06-18",
-          "value": 9063.84,
-          "ma120": 6045.769583333333
-        },
         {
           "date": "2026-06-19",
           "value": 9052.42,
@@ -640,29 +621,29 @@
           "date": "2026-12-09",
           "value": 5260.88,
           "ma120": 6475.410833333333
+        },
+        {
+          "date": "2026-12-10",
+          "value": 5351.09,
+          "ma120": 6446.134583333334
+        },
+        {
+          "date": "2026-12-11",
+          "value": 5064.32,
+          "ma120": 6412.80525
         }
       ],
       "source": "KRX pykrx",
-      "asof": "2026-12-09",
+      "asof": "2026-12-11",
       "metric": "official_index_close",
       "maDays": 120
     },
     "KOSDAQ": {
       "ok": false,
-      "value": 724.63,
-      "ma120": 792.6579999999999,
-      "gapPct": -8.58226372533929,
+      "value": 707.88,
+      "ma120": 787.7310833333333,
+      "gapPct": -10.1368455584409,
       "series": [
-        {
-          "date": "2026-06-17",
-          "value": 1031.96,
-          "ma120": 1083.21975
-        },
-        {
-          "date": "2026-06-18",
-          "value": 1000.93,
-          "ma120": 1083.9685833333335
-        },
         {
           "date": "2026-06-19",
           "value": 966.59,
@@ -1252,27 +1233,37 @@
           "date": "2026-12-09",
           "value": 724.63,
           "ma120": 792.6579999999999
+        },
+        {
+          "date": "2026-12-10",
+          "value": 733.78,
+          "ma120": 790.1731666666667
+        },
+        {
+          "date": "2026-12-11",
+          "value": 707.88,
+          "ma120": 787.7310833333333
         }
       ],
       "source": "KRX pykrx",
-      "asof": "2026-12-09",
+      "asof": "2026-12-11",
       "metric": "official_index_close",
       "maDays": 120
     }
   },
   "rows": [
     {
-      "date": "2026-12-09",
-      "code": "011200",
-      "name": "HMM",
+      "date": "2026-12-11",
+      "code": "089590",
+      "name": "제주항공",
       "market": "KOSPI",
-      "close": 24850.0,
+      "close": 9790.0,
       "entryPrice": null,
-      "cap": 23439463554500.0,
-      "ret120": 12.189616252821667,
-      "rs": 92.81886387995712,
-      "vol": 1.685332579926676,
-      "clv": 0.8695652173913043,
+      "cap": 789475243150.0,
+      "ret120": 100.2044989775051,
+      "rs": 99.35622317596567,
+      "vol": 1.246476732952852,
+      "clv": 0.8484848484848485,
       "marketOK": false,
       "capOK": true,
       "rsOK": true,
@@ -1285,25 +1276,25 @@
         "시장필터",
         "거래량"
       ],
-      "_krxVolume": 1984025.0,
-      "_krxPrev20AvgVolume": 1177230.55,
+      "_krxVolume": 2112181.0,
+      "_krxPrev20AvgVolume": 1694521.0,
       "_nxtMainVolume": null,
       "_nxtPrev20AvgVolume": null,
       "_combinedVolume": null,
       "_combinedPrev20AvgVolume": null
     },
     {
-      "date": "2026-12-09",
-      "code": "294870",
-      "name": "IPARK현대산업개발",
-      "market": "KOSPI",
-      "close": 25800.0,
+      "date": "2026-12-11",
+      "code": "053800",
+      "name": "안랩",
+      "market": "KOSDAQ",
+      "close": 215000.0,
       "entryPrice": null,
-      "cap": 1700409114000.0,
-      "ret120": 24.33734939759036,
-      "rs": 95.39121114683816,
-      "vol": 0.917534621049174,
-      "clv": 0.5909090909090909,
+      "cap": 2392198790000.0,
+      "ret120": 274.5644599303136,
+      "rs": 99.94400895856663,
+      "vol": 0.6470943598138361,
+      "clv": 0.5454545454545454,
       "marketOK": false,
       "capOK": true,
       "rsOK": true,
@@ -1317,8 +1308,40 @@
         "거래량",
         "종가위치"
       ],
-      "_krxVolume": 129894.0,
-      "_krxPrev20AvgVolume": 141568.5,
+      "_krxVolume": 559939.0,
+      "_krxPrev20AvgVolume": 865312.75,
+      "_nxtMainVolume": null,
+      "_nxtPrev20AvgVolume": null,
+      "_combinedVolume": null,
+      "_combinedPrev20AvgVolume": null
+    },
+    {
+      "date": "2026-12-11",
+      "code": "280360",
+      "name": "롯데웰푸드",
+      "market": "KOSPI",
+      "close": 150900.0,
+      "entryPrice": null,
+      "cap": 1388970216600.0,
+      "ret120": 49.258160237388715,
+      "rs": 97.85407725321889,
+      "vol": 0.8552825620461973,
+      "clv": 0.6238532110091743,
+      "marketOK": false,
+      "capOK": true,
+      "rsOK": true,
+      "breakout": true,
+      "volOK": false,
+      "clvOK": false,
+      "signal": false,
+      "passCount": 3,
+      "failed": [
+        "시장필터",
+        "거래량",
+        "종가위치"
+      ],
+      "_krxVolume": 32623.0,
+      "_krxPrev20AvgVolume": 38142.95,
       "_nxtMainVolume": null,
       "_nxtPrev20AvgVolume": null,
       "_combinedVolume": null,
