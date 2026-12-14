@@ -1,12 +1,12 @@
 {
   "state": "success",
   "message": "KRX 스캔 완료 (KRX_POST_18_10_LATEST)",
-  "checked_at": "2026-12-11T19:08:04+09:00",
-  "asof": "2026-12-11",
+  "checked_at": "2026-12-14T19:02:06+09:00",
+  "asof": "2026-12-14",
   "signals": 0,
   "source": "KRX Data Marketplace",
   "volume_status": "KRX_POST_18_10_LATEST",
   "volume_mode": "krx",
-  "volume_capture_started_at": "2026-12-11T18:59:46+09:00",
-  "volume_capture_finished_at": "2026-12-11T19:08:04+09:00"
+  "volume_capture_started_at": "2026-12-14T18:54:27+09:00",
+  "volume_capture_finished_at": "2026-12-14T19:02:06+09:00"
 }
